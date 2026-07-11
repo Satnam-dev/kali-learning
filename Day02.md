@@ -1,7 +1,7 @@
 # Commands used in kali 
 
 ## User Management  
-1.### whoami ### :- which user account you are currently using
+1. whoami :- which user account you are currently using
 2. id     :- Show user ID and group information
 3. who    :- Who is currently logged into the system
 4. passwd :- Change password
