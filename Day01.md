@@ -1,5 +1,5 @@
 # Cybersecurity
-
+Cybersecurity is the process of protecting digital devices, networks, and information from cyber threats and attacks
 Kali Linux is a free Linux operating system designed for cybersecurity and ethical hacking.
 # 5 Phases of hacking
 # Footprinting/Information Gathering
@@ -7,14 +7,14 @@ Kali Linux is a free Linux operating system designed for cybersecurity and ethic
 2. Example:-Domain name ,Ip adresses,email etc
 3. Domain:- Name of the website like google.com
 4. Think of a house , where  IP address = the house address , and port number is a specific door of service inside the house.
-5. Port number is a numberred communication endpoint on a computer that let network services reciecve or sent data
-6. Ip(internet protocal adress) unique number assigned to a device on a network. 
+5. Port number is a logical communication endpoint on a computer that let network services reciecve or sent data
+6. Ip address(internet protocal adress) unique number assigned to a device on a network. 
 
 # Scanning
-1. Find open ports , services and vulnerabilities.
+1. Find open ports , services and vulnerabilities(security weakness that should be fixed).
 2. Tools: nmap, Nessus
 3. Nmap(Network Mapper):- It is network scanning tool that find device on network and discover open ports or detect operating system.
-4. Nessus:- It is a vulnerability(A security weakness that should be fixed) scanner.
+4. Nessus:- It is a vulnerability scanner.
 # Gaining Access
 1. Test wheather vulerabilities can be exploited(Take advantage of or using a weakness)
 2. Done only with permission during ethical hacking
